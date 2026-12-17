@@ -70,12 +70,26 @@ This repository includes screenshots showing:
 - Paper waste prediction
 - Metal waste prediction
 
-## 📁 Repository Contents
+## 📁 Repository Structure
 
-- Dataset images used for training
-- Project demonstration screenshots
-- Exported Teachable Machine model ZIP file
-- Project documentation
+```text
+Smart-Waste-Classification-ML/
+│
+├── Plastic/
+│   └── 20 plastic waste images
+│
+├── Paper/
+│   └── 20 paper waste images
+│
+├── Metal/
+│   └── 20 metal waste images
+│
+├── Screenshots/
+│   └── Project demonstration screenshots
+│
+├── SMART WASTE CLASSIFICATION.zip
+└── README.md
+```
 
 ## 📚 Learning Outcomes
 
@@ -101,7 +115,8 @@ Through this project, I gained practical experience in:
 
 B.Tech – Computer Science and Engineering  
 Specialization: Artificial Intelligence and Machine Learning
+```
 
----
+**One important thing:** Keep the original images in the repository for now. We can remove duplicates later if needed.
 
-*This project was developed as part of my learning journey in machine learning and my first
+After pasting, commit the changes. 😊
